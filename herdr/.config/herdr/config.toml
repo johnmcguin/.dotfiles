@@ -1,0 +1,39 @@
+onboarding = false
+
+[terminal]
+new_cwd = "follow"
+
+# Key Bindings
+[keys]
+prefix = "ctrl+space"
+goto = "prefix+g"
+new_tab = "prefix+t"
+next_tab = "cmd+right"
+previous_tab = "cmd+left"
+split_horizontal = "prefix+s"
+split_vertical = "prefix+v"
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"
+
+# Custom Commands
+[[keys.command]]
+key = "prefix+up"
+type = "shell"
+command = "~/.config/herdr/dev-up.sh"
+description = "apply project layout"
+
+# Theme
+[theme]
+name = "catppuccin"
+
+# UI
+[ui]
+tab_bar_position = "bottom"
+
+# Notifications
+[ui.toast]
+delivery = "herdr"
+delay_seconds = 1
+
+[ui.toast.herdr]
+position = "bottom-right"
